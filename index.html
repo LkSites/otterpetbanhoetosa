@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otterpet | Centro de Estética Animal & Pet Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra Superior -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span><i class="fas fa-sparkles"></i> Especialistas em Estética Animal & Bem-Estar</span>
+            <span><i class="fab fa-whatsapp"></i> Atendimento: (55) 99999-9999</span>
+        </div>
+    </div>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-area">
+                <img src="otterpetbanhoetosa.jpg" alt="Logo Otterpet Centro de Estética Animal" class="logo-img">
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Início</a>
+                <a href="#estetica">Estética & Banho</a>
+                <a href="#diferenciais">Por que a Otterpet?</a>
+                <a href="#loja">Loja Pet</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#agendar" class="btn-header-agendar">Agendar Horário</a>
+                <button class="cart-btn" id="openCartBtn" aria-label="Abrir Carrinho">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-tag">CENTRO DE ESTÉTICA ANIMAL</span>
+                <h1>Cuidado profissional que realça a beleza e o bem-estar do seu <span class="text-teal">pe</span><span class="text-orange">t</span></h1>
+                <p>Na <strong>Otterpet</strong>, unimos técnicas modernas de grooming, cosméticos de alta performance e manejo gentil para transformar o banho e a tosa em uma experiência relaxante e segura.</p>
+                <div class="hero-buttons">
+                    <a href="#agendar" class="btn btn-teal"><i class="fas fa-calendar-check"></i> Agendar Banho & Tosa</a>
+                    <a href="#loja" class="btn btn-dark"><i class="fas fa-bag-shopping"></i> Visitar Loja Online</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>100%</strong>
+                        <span>Produtos Hipoalergênicos</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>Zero</strong>
+                        <span>Gaiolas fechadas / Estresse</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>+2.000</strong>
+                        <span>Pets transformados</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="image-frame">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80" alt="Cachorro tomando banho profissional na Otterpet">
+                </div>
+                <div class="badge-float teal-badge">
+                    <i class="fas fa-shower"></i>
+                    <span>Água climatizada & secagem silenciosa</span>
+                </div>
+                <div class="badge-float orange-badge">
+                    <i class="fas fa-scissors"></i>
+                    <span>Tosa na tesoura & padrão da raça</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços de Estética Animal -->
+    <section id="estetica" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">MENU DE SERVIÇOS</span>
+                <h2>Estética Animal Especializada</h2>
+                <p>Protocolos personalizados para cada tipo de pelagem, pele e temperamento</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&q=80" alt="Banho Terapêutico e Ozônio">
+                        <span class="service-badge">Mais Pedido</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>Banho Completo & Higiênico</h3>
+                        <p>Inclui pré-lavagem, shampoo específico para o tipo de pelo, condicionamento, limpeza auricular, corte de unhas e tosa higiênica.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Cosméticos linha profissional</li>
+                            <li><i class="fas fa-check"></i> Escovação de dentes opcional</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="price">A partir de <strong>R$ 55,00</strong></span>
+                            <button class="btn-select" onclick="selecionarServico('Banho Completo & Higiênico')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80" alt="Tosa na Tesoura e Bebê">
+                        <span class="service-badge orange">Destaque</span>
+                    </div>
+                    <div class="service-body">
+                        <h3>Tosa na Tesoura & Estilo Bebê</h3>
+                        <p>Acabamento artesanal feito 100% na tesoura por groomers certificados, garantindo simetria, caimento natural e conforto.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Banho completo incluso</li>
+                            <li><i class="fas fa-check"></i> Hidratação de brilho finalizadora</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="price">A partir de <strong>R$ 85,00</strong></span>
+                            <button class="btn-select" onclick="selecionarServico('Tosa na Tesoura & Estilo Bebê')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=600&q=80" alt="Desembolo e Hidratação Profunda">
+                    </div>
+                    <div class="service-body">
+                        <h3>Cronograma Capilar & Desembolo</h3>
+                        <p>Tratamento intensivo com máscara de queratina, óleo de argan e remoção cuidadosa de subpelos e nós sem puxões.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Reduz queda de pelos em casa</li>
+                            <li><i class="fas fa-check"></i> Maciez extrema e zero frizz</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="price">A partir de <strong>R$ 95,00</strong></span>
+                            <button class="btn-select" onclick="selecionarServico('Cronograma Capilar & Desembolo')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais" class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="icon-circle teal"><i class="fas fa-heart-pulse"></i></div>
+                    <h4>Manejo Gentil</h4>
+                    <p>Respeitamos os sinais de estresse do seu pet com pausas e reforço positivo.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle orange"><i class="fas fa-pump-soap"></i></div>
+                    <h4>Dermocosméticos</h4>
+                    <p>Fórmulas biodegradáveis, livres de parabenos e seguras para peles sensíveis.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle dark"><i class="fas fa-eye"></i></div>
+                    <h4>Ambiente Transparente</h4>
+                    <p>Área de banho e tosa visível, climatizada e higienizada a cada atendimento.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle teal"><i class="fas fa-van-shuttle"></i></div>
+                    <h4>Táxi Dog Seguro</h4>
+                    <p>Buscamos e entregamos seu melhor amigo com caixas de transporte higienizadas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Agendamento -->
+    <section id="agendar" class="booking-section">
+        <div class="container">
+            <div class="booking-card">
+                <div class="booking-info">
+                    <span class="tag-light">AGENDA ONLINE</span>
+                    <h2>Reserve o horário do seu pet</h2>
+                    <p>Preencha os dados ao lado e envie sua solicitação diretamente para nossa equipe no WhatsApp. Respondemos em poucos minutos!</p>
+                    <div class="booking-hours">
+                        <p><i class="fas fa-clock"></i> <strong>Segunda a Sexta:</strong> 08h30 às 18h30</p>
+                        <p><i class="fas fa-clock"></i> <strong>Sábados:</strong> 08h30 às 16h00</p>
+                    </div>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="tutorName">Seu Nome</label>
+                        <input type="text" id="tutorName" placeholder="Ex: Ana Paula" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="petName">Nome do Pet</label>
+                            <input type="text" id="petName" placeholder="Ex: Thor (Golden)" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="petSize">Porte do Pet</label>
+                            <select id="petSize" required>
+                                <option value="Pequeno (até 10kg)">Pequeno (até 10kg)</option>
+                                <option value="Médio (10kg a 25kg)">Médio (10kg a 25kg)</option>
+                                <option value="Grande (acima de 25kg)">Grande (acima de 25kg)</option>
+                                <option value="Felino (Gato)">Felino (Gato)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="serviceSelect">Serviço Desejado</label>
+                            <select id="serviceSelect" required>
+                                <option value="Banho Completo & Higiênico">Banho Completo & Higiênico</option>
+                                <option value="Tosa na Tesoura & Estilo Bebê">Tosa na Tesoura & Estilo Bebê</option>
+                                <option value="Tosa na Máquina">Tosa na Máquina</option>
+                                <option value="Cronograma Capilar & Desembolo">Cronograma Capilar & Desembolo</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingDate">Data Preferida</label>
+                            <input type="date" id="bookingDate" required>
+                        </div>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" id="taxiDog">
+                        <label for="taxiDog">Preciso de Táxi Dog (Busca e Entrega)</label>
+                    </div>
+                    <button type="submit" class="btn btn-orange full-width">
+                        <i class="fab fa-whatsapp"></i> Solicitar Agendamento via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loja Online -->
+    <section id="loja" class="shop">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">BOUTIQUE & CUIDADOS EM CASA</span>
+                <h2>Loja Otterpet</h2>
+                <p>Mantenha o cuidado profissional em casa com nossa seleção de produtos</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="shop-controls">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="todos">Todos</button>
+                    <button class="filter-btn" data-category="estetica">Shampoos & Perfumes</button>
+                    <button class="filter-btn" data-category="nutricao">Rações & Petiscos</button>
+                    <button class="filter-btn" data-category="acessorios">Coleiras & Bandanas</button>
+                    <button class="filter-btn" data-category="brinquedos">Brinquedos</button>
+                </div>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Buscar produto...">
+                </div>
+            </div>
+
+            <!-- Grade de Produtos -->
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo-wrap">
+                    <img src="otterpetbanhoetosa.jpg" alt="Otterpet" class="footer-logo">
+                </div>
+                <p>Centro de Estética Animal especializado em banho, tosa e bem-estar. Cuidando com técnica, respeito e carinho.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#estetica">Serviços de Estética</a></li>
+                    <li><a href="#agendar">Agendar Banho & Tosa</a></li>
+                    <li><a href="#loja">Loja Online</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Onde Estamos</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Principal, 450 - Centro</p>
+                <p><i class="fas fa-phone-alt"></i> (55) 99999-9999</p>
+                <p><i class="fas fa-envelope"></i> contato@otterpet.com.br</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Otterpet - Centro de Estética Animal. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrinho Lateral -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Sacola Otterpet</h3>
+            <button id="closeCartBtn" class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="checkout-fields">
+                <input type="text" id="clientName" placeholder="Seu nome completo" required>
+                <input type="text" id="clientAddress" placeholder="Endereço de entrega ou 'Retirar na loja'" required>
+                <select id="clientPayment">
+                    <option value="PIX">Pagamento via PIX</option>
+                    <option value="Cartão de Crédito/Débito">Cartão na Entrega / Balcão</option>
+                    <option value="Dinheiro">Dinheiro</option>
+                </select>
+            </div>
+            <div class="cart-summary">
+                <span>Total do Pedido:</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button id="sendOrderBtn" class="btn btn-whatsapp full-width">
+                <i class="fab fa-whatsapp"></i> Enviar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Notificação Flutuante -->
+    <div id="toast" class="toast">Produto adicionado à sacola!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
